@@ -1,0 +1,68 @@
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	margin: 16px;
+	background: #f8f9fb;
+}
+
+.pokemon-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+	gap: 12px;
+	align-items: start;
+}
+
+.pokemon-card {
+	background: white;
+	border-radius: 8px;
+	box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+	padding: 12px;
+	text-align: center;
+}
+
+.pokemon-card img.pokemon-img {
+	width: 96px;
+	height: 96px;
+	object-fit: contain;
+	display: block;
+	margin: 0 auto 8px auto;
+}
+
+.pokemon-name {
+	text-transform: capitalize;
+	margin: 0 0 8px 0;
+}
+
+/* Background colors por tipo */
+.type-normal { background: #A8A77A; }
+.type-fire { background: linear-gradient(180deg, #FFA756, #FF675C); color: white; }
+.type-water { background: linear-gradient(180deg, #58ABF6, #3B9DFE); color: white; }
+.type-grass { background: linear-gradient(180deg, #8BBE8A, #63BF5D); color: white; }
+.type-electric { background: linear-gradient(180deg, #F9CF30, #F6D55C); color: black; }
+.type-ice { background: linear-gradient(180deg, #98D8D8, #91D8FF); color: black; }
+.type-fighting { background: linear-gradient(180deg, #C03028, #9C2F2F); color: white; }
+.type-poison { background: linear-gradient(180deg, #A040A0, #9B59B6); color: white; }
+.type-ground { background: linear-gradient(180deg, #E2BF65, #D8A25A); color: black; }
+.type-flying { background: linear-gradient(180deg, #A890F0, #8A79E6); color: white; }
+.type-psychic { background: linear-gradient(180deg, #F85888, #FF5598); color: white; }
+.type-bug { background: linear-gradient(180deg, #A8B820, #8FB71B); color: black; }
+.type-rock { background: linear-gradient(180deg, #B8A038, #A58E2E); color: black; }
+.type-ghost { background: linear-gradient(180deg, #705898, #6B4FA0); color: white; }
+.type-dragon { background: linear-gradient(180deg, #7038F8, #5A2FDA); color: white; }
+.type-dark { background: linear-gradient(180deg, #705848, #5C4B3E); color: white; }
+.type-steel { background: linear-gradient(180deg, #B7B7CE, #9EA1B4); color: black; }
+.type-fairy { background: linear-gradient(180deg, #FDB9E9, #F6B0D9); color: black; }
+
+#search {
+	margin-bottom: 12px;
+}
+
+#search-message {
+	margin-top: 6px;
+	font-size: 0.95rem;
+}
+
+@media (max-width: 480px) {
+	.pokemon-grid { gap: 8px; }
+	.pokemon-card { padding: 8px; }
+}
+
